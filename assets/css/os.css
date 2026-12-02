@@ -482,7 +482,7 @@ html.motion .pro-line[data-line="1"]{opacity:1}
   /* No swap on a phone: there is not enough width for the mark to be dramatic
      at either end of it. */
   .hero{height:auto}
-  .hero-sticky{position:static;height:auto;min-height:100svh;padding:104px 0 70px}
+  .hero-sticky{position:relative;height:auto;min-height:100svh;padding:104px 0 70px}
   /* The hero fills the viewport on a phone and the two buttons already sit at
      the bottom of it, so the cue would land on top of them. */
   .scroll-cue{display:none}
@@ -800,4 +800,9 @@ html.motion .pro-line[data-line="1"]{opacity:1}
 }
 @media (prefers-reduced-motion:reduce){
   .lb{transition:none}
+}
+
+/* The persona labels sit at fixed percentages and ran past the edge of a 320px phone. */
+@media (max-width:360px){
+  .terr{white-space:normal;max-width:34vw;text-align:center;line-height:1.3}
 }
